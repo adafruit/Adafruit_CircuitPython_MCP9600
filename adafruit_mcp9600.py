@@ -306,7 +306,7 @@ class MCP9600:
         setattr(
             self,
             f"_alert_{alert_number}_temperature_limit",
-            int(alert_temp_limit / 0.0625),
+            int(alert_temp_limit / 0.0625) & 0xFFFF,  # two's complement
         )
         setattr(self, f"_alert_{alert_number}_hysteresis", alert_hysteresis)
         setattr(self, f"_alert_{alert_number}_temp_direction", alert_temp_direction)
