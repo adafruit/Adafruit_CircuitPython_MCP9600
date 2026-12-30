@@ -121,8 +121,8 @@ class MCP9600:
     THERMOCOUPLE = 0
 
     # Temperature change type to trigger alert. Rising is heating up. Falling is cooling down.
-    RISING = 1
-    FALLING = 0
+    RISING = 0
+    FALLING = 1
 
     # Alert output options
     ACTIVE_HIGH = 1
