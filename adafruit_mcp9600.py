@@ -190,13 +190,13 @@ class MCP9600:
     _alert_4_mode = RWBit(0xB, 1)
     _alert_4_enable = RWBit(0xB, 0)
     # Alert 1 Hysteresis - 0xc
-    _alert_1_hysteresis = UnaryStruct(0xC, ">H")
+    _alert_1_hysteresis = UnaryStruct(0xC, ">B")
     # Alert 2 Hysteresis - 0xd
-    _alert_2_hysteresis = UnaryStruct(0xD, ">H")
+    _alert_2_hysteresis = UnaryStruct(0xD, ">B")
     # Alert 3 Hysteresis - 0xe
-    _alert_3_hysteresis = UnaryStruct(0xE, ">H")
+    _alert_3_hysteresis = UnaryStruct(0xE, ">B")
     # Alert 4 Hysteresis - 0xf
-    _alert_4_hysteresis = UnaryStruct(0xF, ">H")
+    _alert_4_hysteresis = UnaryStruct(0xF, ">B")
     # Alert 1 Limit - 0x10
     _alert_1_temperature_limit = UnaryStruct(0x10, ">H")
     # Alert 2 Limit - 0x11
