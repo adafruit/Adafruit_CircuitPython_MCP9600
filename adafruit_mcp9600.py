@@ -200,11 +200,11 @@ class MCP9600:
     # Alert 1 Limit - 0x10
     _alert_1_temperature_limit = UnaryStruct(0x10, ">H")
     # Alert 2 Limit - 0x11
-    _alert_2_limit = UnaryStruct(0x11, ">H")
+    _alert_2_temperature_limit = UnaryStruct(0x11, ">H")
     # Alert 3 Limit - 0x12
-    _alert_3_limit = UnaryStruct(0x12, ">H")
+    _alert_3_temperature_limit = UnaryStruct(0x12, ">H")
     # Alert 4 Limit - 0x13
-    _alert_4_limit = UnaryStruct(0x13, ">H")
+    _alert_4_temperature_limit = UnaryStruct(0x13, ">H")
     # Device ID/Revision - 0x20
     _device_id = ROBits(8, 0x20, 8, register_width=2, lsb_first=False)
     _revision_id = ROBits(8, 0x20, 0, register_width=2)
